@@ -1,1 +1,0 @@
-# Ya-tkha GitHub Pages
